@@ -1,0 +1,4 @@
+# Some useful links:
+* C++ Reference : http://www.cplusplus.com/reference/ 
+* libLAS C++ Class API : https://www.liblas.org/doxygen/annotated.html
+* Boost Voronoi Library : https://www.boost.org/doc/libs/1_55_0/libs/polygon/doc/voronoi_main.htm
